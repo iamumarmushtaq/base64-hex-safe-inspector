@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "base64-hex-safe-inspector"
+version = "0.1.0"
+description = "Decode a Base64, Base64url or hex blob and describe what is inside without running it."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Umar Mushtaq" }]
+requires-python = ">=3.10"
+keywords = ["base64", "malware-analysis", "incident-response", "blue-team", "cli"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Topic :: Security",
+  "Environment :: Console",
+]
+
+[project.urls]
+Homepage = "https://github.com/iamumarmushtaq/base64-hex-safe-inspector"
+
+[project.scripts]
+base64-hex-safe-inspector = "base64_hex_safe_inspector:main"
+
+[tool.setuptools]
+py-modules = ["base64_hex_safe_inspector"]
